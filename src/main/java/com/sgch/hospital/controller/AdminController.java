@@ -56,6 +56,7 @@ public class AdminController {
     private final DoctorService doctorService;
     private final BloqueoHorarioService bloqueoHorarioService;
     private final AdminService adminService;
+    
     @GetMapping("/usuarios")
     public ResponseEntity<List<Usuario>> obtenerTodosLosUsuarios() {
         try {
