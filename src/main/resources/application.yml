@@ -24,7 +24,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/hospital_sgch
     username: postgres
-    password: contraseña
+    password: contraseñ
     driver-class-name: org.postgresql.Driver
 
   jpa:
