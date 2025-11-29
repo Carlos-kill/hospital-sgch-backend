@@ -11,8 +11,8 @@ spring:
   mail:
     host: smtp.gmail.com
     port: 587
-    username: correo
-    password: contraseñaa
+    username: carlos.cme.20@gmail.com
+    password: carlos04
     properties:
       mail:
         smtp:
@@ -24,7 +24,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/hospital_sgch
     username: postgres
-    password: contraseñ
+    password: carlos04
     driver-class-name: org.postgresql.Driver
 
   jpa:
