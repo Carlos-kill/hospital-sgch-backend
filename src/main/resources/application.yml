@@ -11,8 +11,8 @@ spring:
   mail:
     host: smtp.gmail.com
     port: 587
-    username: carlos.cme.20@gmail.com
-    password: carlos04
+    username: XXXXXX
+    password: XXXXXX
     properties:
       mail:
         smtp:
@@ -24,7 +24,7 @@ spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/hospital_sgch
     username: postgres
-    password: carlos04
+    password: XXXXXXXX
     driver-class-name: org.postgresql.Driver
 
   jpa:
@@ -42,5 +42,5 @@ spring:
     path: python/analytics_script.py
 
 jwt:
-  secret:  ZXCVBN-SECRET-QUYWTQ-YYYQKP
+  secret:  XXXXXX
   expiration: 3600000 # 1 hora
